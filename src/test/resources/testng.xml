@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<!--
+  testng.xml - Defines which tests to run and in what order.
+  You can control parallel execution, grouping, and test priority here.
+-->
+<suite name="E-Commerce Automation Suite" verbose="1" parallel="false">
+
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Inventory Tests">
+        <classes>
+            <class name="tests.InventoryTest"/>
+        </classes>
+    </test>
+
+    <test name="Checkout Tests">
+        <classes>
+            <class name="tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>
